@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e600]:
+    - generic [ref=e602]:
+      - link "EventHub" [ref=e603] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e608]:
+        - link "Home" [ref=e609] [cursor=pointer]:
+          - /url: /
+        - link "Events" [ref=e610] [cursor=pointer]:
+          - /url: /events
+        - link "My Bookings" [ref=e611] [cursor=pointer]:
+          - /url: /bookings
+        - link "API Docs" [ref=e612] [cursor=pointer]:
+          - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+        - button "Admin" [ref=e614] [cursor=pointer]
+        - generic [ref=e617]:
+          - generic "sktester@gmail.com" [ref=e618]
+          - button "Logout" [ref=e619] [cursor=pointer]
+  - main [ref=e620]:
+    - generic [ref=e975]:
+      - navigation [ref=e976]:
+        - link "My Bookings" [ref=e977] [cursor=pointer]:
+          - /url: /bookings
+        - generic [ref=e978]: /
+        - generic [ref=e979]: H-1DB2EI
+      - generic [ref=e980]:
+        - generic [ref=e981]:
+          - generic [ref=e982]:
+            - generic [ref=e983]: H-1DB2EI
+            - generic [ref=e984]: confirmed
+          - heading "Hollywood Monsoon Night — Los Angeles" [level=1] [ref=e985]
+        - button "Cancel Booking" [ref=e986] [cursor=pointer]
+      - generic [ref=e987]:
+        - generic [ref=e988]:
+          - heading "Event Details" [level=2] [ref=e989]
+          - generic [ref=e990]:
+            - generic [ref=e991]:
+              - generic [ref=e992]: Event
+              - generic [ref=e993]: Hollywood Monsoon Night — Los Angeles
+            - generic [ref=e994]:
+              - generic [ref=e995]: Category
+              - generic [ref=e996]: Concert
+            - generic [ref=e997]:
+              - generic [ref=e998]: Date
+              - generic [ref=e999]: Sunday, 12 July 2026
+            - generic [ref=e1000]:
+              - generic [ref=e1001]: Venue
+              - generic [ref=e1002]: Dome, NSCI SVP Stadium, Worli
+            - generic [ref=e1003]:
+              - generic [ref=e1004]: City
+              - generic [ref=e1005]: Los Angeles
+        - generic [ref=e1006]:
+          - heading "Customer Details" [level=2] [ref=e1007]
+          - generic [ref=e1008]:
+            - generic [ref=e1009]:
+              - generic [ref=e1010]: Name
+              - generic [ref=e1011]: Alon Musk
+            - generic [ref=e1012]:
+              - generic [ref=e1013]: Email
+              - generic [ref=e1014]: alon.musk@space.com
+            - generic [ref=e1015]:
+              - generic [ref=e1016]: Phone
+              - generic [ref=e1017]: "9854785236"
+        - generic [ref=e1018]:
+          - heading "Payment Summary" [level=2] [ref=e1019]
+          - generic [ref=e1020]:
+            - generic [ref=e1021]:
+              - generic [ref=e1022]: Tickets
+              - generic [ref=e1023]: "3"
+            - generic [ref=e1024]:
+              - generic [ref=e1025]: Price per ticket
+              - generic [ref=e1026]: $2,500
+            - generic [ref=e1027]:
+              - generic [ref=e1028]: Total Paid
+              - generic [ref=e1029]: $7,500
+        - generic [ref=e1030]:
+          - heading "Refund" [level=2] [ref=e1031]
+          - button "Check eligibility for refund?" [ref=e1032] [cursor=pointer]
+        - generic [ref=e1033]:
+          - heading "Booking Information" [level=2] [ref=e1034]
+          - generic [ref=e1035]:
+            - generic [ref=e1036]:
+              - generic [ref=e1037]: Booked on
+              - generic [ref=e1038]: Saturday, 28 November 2026
+            - generic [ref=e1039]:
+              - generic [ref=e1040]: Booking ID
+              - generic [ref=e1041]: "#84356"
+      - link [ref=e1043] [cursor=pointer]:
+        - /url: /bookings
+        - button "← Back to My Bookings" [ref=e1044]
+  - contentinfo [ref=e714]:
+    - generic [ref=e715]:
+      - generic [ref=e716]:
+        - generic [ref=e717]:
+          - heading "Rahul Shetty Academy" [level=3] [ref=e718]
+          - paragraph [ref=e719]: India's leading QA automation training academy — empowering engineers to build real-world testing skills.
+        - generic [ref=e720]:
+          - heading "Popular Courses" [level=3] [ref=e721]
+          - list [ref=e722]:
+            - listitem [ref=e723]:
+              - link "Selenium WebDriver with Java" [ref=e724] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e725]:
+              - link "Playwright with JavaScript" [ref=e726] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e727]:
+              - link "RestAssured API Testing" [ref=e728] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e729]:
+              - link "Cypress End-to-End Testing" [ref=e730] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e731]:
+              - link "Appium Mobile Testing" [ref=e732] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+        - generic [ref=e733]:
+          - heading "QA Job Hiring Platform" [level=3] [ref=e734]
+          - paragraph [ref=e735]: Get hired faster — take skill assessments trusted by top QA employers worldwide.
+          - link "techsmarthire.com →" [ref=e736] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+        - generic [ref=e737]:
+          - heading "EventHub Practice App" [level=3] [ref=e738]
+          - list [ref=e739]:
+            - listitem [ref=e740]:
+              - link "Browse Events" [ref=e741] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e742]:
+              - link "My Bookings" [ref=e743] [cursor=pointer]:
+                - /url: /bookings
+            - listitem [ref=e744]:
+              - link "Manage Events" [ref=e745] [cursor=pointer]:
+                - /url: /admin/events
+            - listitem [ref=e746]:
+              - link "API Documentation" [ref=e747] [cursor=pointer]:
+                - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+      - generic [ref=e748]:
+        - paragraph [ref=e749]: © 2026 Rahul Shetty Academy. All rights reserved.
+        - generic [ref=e750]:
+          - link "rahulshettyacademy.com →" [ref=e751] [cursor=pointer]:
+            - /url: https://rahulshettyacademy.com
+          - link "techsmarthire.com →" [ref=e752] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+  - alert [ref=e60]

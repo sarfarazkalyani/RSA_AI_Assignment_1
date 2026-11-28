@@ -1,0 +1,100 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e600]:
+    - generic [ref=e602]:
+      - link "EventHub" [ref=e603] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e608]:
+        - link "Home" [ref=e609] [cursor=pointer]:
+          - /url: /
+        - link "Events" [ref=e610] [cursor=pointer]:
+          - /url: /events
+        - link "My Bookings" [ref=e611] [cursor=pointer]:
+          - /url: /bookings
+        - link "API Docs" [ref=e612] [cursor=pointer]:
+          - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+        - button "Admin" [ref=e614] [cursor=pointer]
+        - generic [ref=e617]:
+          - generic "sktester@gmail.com" [ref=e618]
+          - button "Logout" [ref=e619] [cursor=pointer]
+  - main [ref=e620]:
+    - generic [ref=e946]:
+      - generic [ref=e947]:
+        - generic [ref=e948]:
+          - heading "My Bookings" [level=1] [ref=e949]
+          - paragraph [ref=e950]: View and manage all your ticket bookings
+        - generic [ref=e951]:
+          - button "Clear all bookings" [ref=e952] [cursor=pointer]
+          - paragraph [ref=e953]: Do this often for clean test data.
+      - generic [ref=e955]:
+        - generic [ref=e956]:
+          - generic [ref=e957]:
+            - generic [ref=e958]:
+              - generic [ref=e959]: H-1DB2EI
+              - generic [ref=e960]: confirmed
+              - generic [ref=e961]: "#84356"
+            - heading "Hollywood Monsoon Night — Los Angeles" [level=3] [ref=e962]
+            - generic [ref=e963]:
+              - generic [ref=e964]: 📅 12 Jul 2026
+              - generic [ref=e965]: 🎫 3 tickets
+              - generic [ref=e966]: 📍 Los Angeles
+              - generic [ref=e967]: 🗓 Booked 28 Nov 2026
+          - generic [ref=e968]:
+            - paragraph [ref=e969]: $7,500
+            - paragraph [ref=e970]: total
+        - generic [ref=e971]:
+          - link [ref=e972] [cursor=pointer]:
+            - /url: /bookings/84356
+            - button "View Details" [ref=e973]
+          - button "Cancel Booking" [ref=e974] [cursor=pointer]
+  - contentinfo [ref=e714]:
+    - generic [ref=e715]:
+      - generic [ref=e716]:
+        - generic [ref=e717]:
+          - heading "Rahul Shetty Academy" [level=3] [ref=e718]
+          - paragraph [ref=e719]: India's leading QA automation training academy — empowering engineers to build real-world testing skills.
+        - generic [ref=e720]:
+          - heading "Popular Courses" [level=3] [ref=e721]
+          - list [ref=e722]:
+            - listitem [ref=e723]:
+              - link "Selenium WebDriver with Java" [ref=e724] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e725]:
+              - link "Playwright with JavaScript" [ref=e726] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e727]:
+              - link "RestAssured API Testing" [ref=e728] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e729]:
+              - link "Cypress End-to-End Testing" [ref=e730] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e731]:
+              - link "Appium Mobile Testing" [ref=e732] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+        - generic [ref=e733]:
+          - heading "QA Job Hiring Platform" [level=3] [ref=e734]
+          - paragraph [ref=e735]: Get hired faster — take skill assessments trusted by top QA employers worldwide.
+          - link "techsmarthire.com →" [ref=e736] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+        - generic [ref=e737]:
+          - heading "EventHub Practice App" [level=3] [ref=e738]
+          - list [ref=e739]:
+            - listitem [ref=e740]:
+              - link "Browse Events" [ref=e741] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e742]:
+              - link "My Bookings" [ref=e743] [cursor=pointer]:
+                - /url: /bookings
+            - listitem [ref=e744]:
+              - link "Manage Events" [ref=e745] [cursor=pointer]:
+                - /url: /admin/events
+            - listitem [ref=e746]:
+              - link "API Documentation" [ref=e747] [cursor=pointer]:
+                - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+      - generic [ref=e748]:
+        - paragraph [ref=e749]: © 2026 Rahul Shetty Academy. All rights reserved.
+        - generic [ref=e750]:
+          - link "rahulshettyacademy.com →" [ref=e751] [cursor=pointer]:
+            - /url: https://rahulshettyacademy.com
+          - link "techsmarthire.com →" [ref=e752] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+  - alert [ref=e60]

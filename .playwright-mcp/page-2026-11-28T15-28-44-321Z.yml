@@ -1,0 +1,153 @@
+- generic [ref=e1]:
+  - navigation [ref=e61]:
+    - generic [ref=e63]:
+      - link "EventHub" [ref=e64] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e69]:
+        - link "Home" [ref=e70] [cursor=pointer]:
+          - /url: /
+        - link "Events" [ref=e71] [cursor=pointer]:
+          - /url: /events
+        - link "My Bookings" [ref=e72] [cursor=pointer]:
+          - /url: /bookings
+        - link "API Docs" [ref=e73] [cursor=pointer]:
+          - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+        - button "Admin" [ref=e75] [cursor=pointer]
+        - generic [ref=e78]:
+          - generic "sktester@gmail.com" [ref=e79]
+          - button "Logout" [ref=e80] [cursor=pointer]
+  - main [ref=e81]:
+    - generic [ref=e301]:
+      - navigation [ref=e302]:
+        - link "Events" [ref=e303] [cursor=pointer]:
+          - /url: /events
+        - generic [ref=e304]: /
+        - generic [ref=e305]: Hollywood Monsoon Night — Los Angeles
+      - generic [ref=e306]:
+        - generic [ref=e307]:
+          - img "Hollywood Monsoon Night — Los Angeles" [ref=e309]
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: Concert
+              - generic [ref=e313]: Featured
+            - heading "Hollywood Monsoon Night — Los Angeles" [level=1] [ref=e314]
+            - generic [ref=e315]: This is a featured event — always available for practice
+            - generic [ref=e318]:
+              - generic [ref=e319]:
+                - generic [ref=e320]: 📅
+                - generic [ref=e321]:
+                  - paragraph [ref=e322]: Date
+                  - paragraph [ref=e323]: Sunday, 12 July
+              - generic [ref=e324]:
+                - generic [ref=e325]: 🕐
+                - generic [ref=e326]:
+                  - paragraph [ref=e327]: Time
+                  - paragraph [ref=e328]: 12:30 am
+              - generic [ref=e329]:
+                - generic [ref=e330]: 📍
+                - generic [ref=e331]:
+                  - paragraph [ref=e332]: Venue
+                  - paragraph [ref=e333]: Dome, NSCI SVP Stadium, Worli
+              - generic [ref=e334]:
+                - generic [ref=e335]: 🌆
+                - generic [ref=e336]:
+                  - paragraph [ref=e337]: City
+                  - paragraph [ref=e338]: Los Angeles
+              - generic [ref=e339]:
+                - generic [ref=e340]: 🎫
+                - generic [ref=e341]:
+                  - paragraph [ref=e342]: Available
+                  - paragraph [ref=e343]: 1373 / 3000 seats
+              - generic [ref=e344]:
+                - generic [ref=e345]: 💰
+                - generic [ref=e346]:
+                  - paragraph [ref=e347]: Price per ticket
+                  - paragraph [ref=e348]: $2,500
+            - generic [ref=e349]:
+              - heading "About this event" [level=2] [ref=e350]
+              - paragraph [ref=e351]: An unforgettable evening of live music performed by A-list playback singers under the open Mumbai sky. Featuring chart-toppers from the last three decades with a stunning light show and pyrotechnics.
+        - generic [ref=e353]:
+          - generic [ref=e354]:
+            - heading "Book Tickets" [level=2] [ref=e355]
+            - generic [ref=e356]: $2,500
+          - paragraph [ref=e357]: per ticket
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - generic [ref=e360]: Tickets
+              - generic [ref=e361]:
+                - button "−" [ref=e362] [cursor=pointer]
+                - generic [ref=e363]: "2"
+                - button "+" [active] [ref=e364] [cursor=pointer]
+                - generic [ref=e365]: (max 10)
+            - generic [ref=e366]:
+              - generic [ref=e367]: Full Name*
+              - textbox "Full Name*" [ref=e368]:
+                - /placeholder: Your full name
+            - generic [ref=e369]:
+              - generic [ref=e370]: Email*
+              - textbox "Email*" [ref=e371]:
+                - /placeholder: you@email.com
+            - generic [ref=e372]:
+              - generic [ref=e373]: Phone Number*
+              - textbox "Phone Number*" [ref=e374]:
+                - /placeholder: +91 98765 43210
+            - generic [ref=e375]:
+              - generic [ref=e376]:
+                - generic [ref=e377]: $2,500 × 2 tickets
+                - generic [ref=e378]: $5,000
+              - generic [ref=e379]:
+                - generic [ref=e380]: Total
+                - generic [ref=e381]: $5,000
+            - button "Confirm Booking" [ref=e382] [cursor=pointer]
+  - contentinfo [ref=e175]:
+    - generic [ref=e176]:
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "Rahul Shetty Academy" [level=3] [ref=e179]
+          - paragraph [ref=e180]: India's leading QA automation training academy — empowering engineers to build real-world testing skills.
+        - generic [ref=e181]:
+          - heading "Popular Courses" [level=3] [ref=e182]
+          - list [ref=e183]:
+            - listitem [ref=e184]:
+              - link "Selenium WebDriver with Java" [ref=e185] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e186]:
+              - link "Playwright with JavaScript" [ref=e187] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e188]:
+              - link "RestAssured API Testing" [ref=e189] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e190]:
+              - link "Cypress End-to-End Testing" [ref=e191] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+            - listitem [ref=e192]:
+              - link "Appium Mobile Testing" [ref=e193] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com
+        - generic [ref=e194]:
+          - heading "QA Job Hiring Platform" [level=3] [ref=e195]
+          - paragraph [ref=e196]: Get hired faster — take skill assessments trusted by top QA employers worldwide.
+          - link "techsmarthire.com →" [ref=e197] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+        - generic [ref=e198]:
+          - heading "EventHub Practice App" [level=3] [ref=e199]
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "Browse Events" [ref=e202] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e203]:
+              - link "My Bookings" [ref=e204] [cursor=pointer]:
+                - /url: /bookings
+            - listitem [ref=e205]:
+              - link "Manage Events" [ref=e206] [cursor=pointer]:
+                - /url: /admin/events
+            - listitem [ref=e207]:
+              - link "API Documentation" [ref=e208] [cursor=pointer]:
+                - /url: https://api.eventhub.rahulshettyacademy.com/api/docs
+      - generic [ref=e209]:
+        - paragraph [ref=e210]: © 2026 Rahul Shetty Academy. All rights reserved.
+        - generic [ref=e211]:
+          - link "rahulshettyacademy.com →" [ref=e212] [cursor=pointer]:
+            - /url: https://rahulshettyacademy.com
+          - link "techsmarthire.com →" [ref=e213] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+  - alert [ref=e60]
